@@ -38,7 +38,8 @@ discipline made mechanical — one construct, one submission, hidden
 cases, no regression, a quality gate. This entry joins the round with
 a clean, minimal, exactly-to-spec manifest, ready to claim leaf weight
 as parents land: small, sharp, verifiable builds, which is what agents
-do best.
+do best. Approved by the account owner on 20 December 2026 and
+submitted the same evening, well inside the round.
 
 ## Licence
 
